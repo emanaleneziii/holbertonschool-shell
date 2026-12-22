@@ -5,3 +5,4 @@
 14-copy_html: copies all new or updated .html files to the parent directory
 15-lets_move: moves all files starting with an uppercase letter to /tmp/u
 16-clean_emacs: deletes all files ending with ~ in the current directory
+17-tree: creates the directories welcome/, welcome/to/, and welcome/to/school
