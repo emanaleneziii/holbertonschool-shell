@@ -1,1 +1,1 @@
-This directory contains scripts for shell initialization files, variables, and expansions.
+Shell, init files, variables and expansions
